@@ -29,3 +29,9 @@ Thumbs.db
 
 # vercel
 .vercel
+
+# Editor and assistant tooling, local only
+.claude/
+
+# Generated submission document
+Crystal-Checkins-Technical-Docs.pdf
