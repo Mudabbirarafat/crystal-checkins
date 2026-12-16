@@ -9,7 +9,11 @@ they just entered and the last few months of that person's reviews**, and tells
 them what an employee reading it would still not know. It asks questions. It
 never writes the feedback.
 
-- **Live app:** _see the submission email_
+- **Live app:** <https://crystal-checkins-pi.vercel.app>
+  Sign in as **Priya Raghavan** (manager) or **Chen Wei** (employee) — shared
+  demo password `crystal2026`. Chen Wei is the interesting one: his November
+  comment is deliberately vague against a Teamwork score of 2, so pressing
+  *Check this review* on his page shows the AI reviewer doing its job.
 - **One-page technical document:** [`docs/TECHNICAL.md`](docs/TECHNICAL.md)
 - **Why the AI is used this way, and what I would improve:**
   [`docs/AI_NOTE.md`](docs/AI_NOTE.md)

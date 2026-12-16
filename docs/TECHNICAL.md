@@ -2,7 +2,9 @@
 
 Monthly 1–5 performance check-ins for a ~20 person team, with an AI reviewer
 that reads a manager's draft before it is submitted.
-Next.js 15 · TypeScript · Supabase (Postgres) · Google Gemini Flash · Vercel.
+Next.js 15 · TypeScript · Supabase (Postgres) · Google Gemini Flash Lite · Vercel.
+
+Live: <https://crystal-checkins-pi.vercel.app>
 
 ## Architecture
 
