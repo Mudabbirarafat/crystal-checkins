@@ -9,11 +9,32 @@ they just entered and the last few months of that person's reviews**, and tells
 them what an employee reading it would still not know. It asks questions. It
 never writes the feedback.
 
-- **Live app:** <https://crystal-checkins-pi.vercel.app>
-  Sign in as **Priya Raghavan** (manager) or **Chen Wei** (employee) — shared
-  demo password `crystal2026`. Chen Wei is the interesting one: his November
-  comment is deliberately vague against a Teamwork score of 2, so pressing
-  *Check this review* on his page shows the AI reviewer doing its job.
+## Open it
+
+**<https://crystal-checkins-pi.vercel.app>**
+
+**Password: `crystal2026`** — the same one for everybody. Pick a name from the
+dropdown, type the password, and you are in. There is nothing to install, no
+account to create and no invite to wait for.
+
+| Sign in as | You get | Worth seeing |
+| --- | --- | --- |
+| **Priya Raghavan** | the manager view | her ten reports, then open **Chen Wei** |
+| **Chen Wei** | the employee view | six months of his own scores and feedback |
+
+Start with **Priya Raghavan → Chen Wei**. His November comment reads "Good
+month overall. Keep it up." against a Teamwork score of 2, which is the case
+the AI reviewer exists for: press **Check this review** and it will tell you,
+in about two seconds, exactly what an employee reading that would still not
+know.
+
+The password is in this public README on purpose. Everyone in the demo is
+fictional and every review in it was generated, so there is nothing here to
+protect, and a reviewer should not have to hunt through a document to see the
+thing working. A real deployment would not do this — see `.env.example`.
+
+## The rest of the submission
+
 - **One-page technical document:** [`docs/TECHNICAL.md`](docs/TECHNICAL.md)
 - **Why the AI is used this way, and what I would improve:**
   [`docs/AI_NOTE.md`](docs/AI_NOTE.md)
