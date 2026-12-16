@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { Person } from "@/lib/types";
 
@@ -20,7 +19,6 @@ export function LoginForm({
   managers: Person[];
   employees: Person[];
 }) {
-  const router = useRouter();
   const [personId, setPersonId] = useState(managers[0]?.id ?? "");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -41,17 +39,28 @@ export function LoginForm({
 
       if (!response.ok) {
         setError(body.error ?? "That did not work.");
+        setBusy(false);
         return;
       }
 
-      router.push(body.redirectTo);
-      // The dashboards are server components reading a cookie that has only
-      // just been set; refresh makes the router fetch them again rather than
-      // serving the pre-login render.
-      router.refresh();
+      // A hard navigation, not router.push.
+      //
+      // The dashboards are server components whose entire output depends on a
+      // cookie that was set by the response we just read. router.push followed
+      // by router.refresh looks right and does not work: refresh re-renders
+      // the route the user is still on, which aborts the navigation push had
+      // just started, and they stay on the login page with a valid session.
+      // That is exactly what happened the first time this was tested against
+      // the real app.
+      //
+      // A full page load is the honest thing here anyway — it is one
+      // navigation, once, and it guarantees the server renders with the
+      // cookie rather than racing a client-side cache. busy is deliberately
+      // left on: the page is going away, and flipping the button back to
+      // "Sign in" first only produces a flicker.
+      window.location.assign(body.redirectTo);
     } catch {
       setError("Could not reach the server.");
-    } finally {
       setBusy(false);
     }
   }
