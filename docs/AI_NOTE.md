@@ -63,24 +63,61 @@ submitted anyway" is visible later rather than prevented now.
 
 ## Engineering, briefly
 
-Gemini Flash, not Pro: a manager is sitting there waiting, and "is this
-sentence specific?" is reading comprehension, not hard reasoning. Constrained
-decoding (`responseSchema`) for shape, then validation anyway for contents —
-unknown issue types dropped, duplicates collapsed, the verdict re-derived from
-the surviving issues. An 8-second timeout, and on any failure a deterministic
-offline guard answers and the panel says it is a reduced check. The feature
-degrades; it does not vanish and it does not block.
+**Flash Lite, and I measured it rather than assuming.** A manager is sitting
+there waiting, and "is this sentence specific?" is reading comprehension, not
+hard reasoning. On the same draft and prompt, `gemini-3.6-flash` took **22.2s**
+with thinking set to low, 24.9s at minimal and 27.4s by default;
+`gemini-3.1-flash-lite` took **1.7s** and returned the same verdict and the
+same issue count. Capping the thinking level barely moved the number, because
+the thinking was never the useful part. Nobody waits 22 seconds for feedback on
+a sentence they already wrote, so the production path uses the lite model.
+
+**The model's answers are fact-checked before they are shown.**
+`responseSchema` constrains the *shape* of the reply. Nothing constrains the
+*contents*, and in testing that is where the feature was weakest — not
+malformed JSON, but well-formed claims that were simply false. Two that showed
+up repeatedly:
+
+- `missing_dimension` raised for scores of **4/5**, when that issue type is
+  defined only for 1, 2 and 5
+- `repeats_previous` raised against a draft that repeated nothing, the label
+  borrowed to make a different complaint
+
+Both are decidable from data the app already holds — the scores are in the
+draft, the previous comments are in the history — so `src/lib/ai/reconcile.ts`
+drops a claim the data contradicts and re-derives the verdict from what
+survives. It only ever removes; it never invents an issue and never rewrites
+the model's wording. Dropped claims are logged, because a rising rate there is
+how a prompt regression would first show up.
+
+That matters more than it sounds. **A reviewer that flags a genuinely good
+comment is worse than no reviewer**, because the third time it happens the
+manager stops reading the panel, and then the feature is decoration whatever
+its intentions were.
+
+Beyond that: unknown issue types dropped, duplicates collapsed, an 8-second
+timeout, and on any failure a deterministic offline guard answers and the panel
+says it is a reduced check. The feature degrades; it does not vanish and it
+does not block.
 
 ## What I would improve with more time
 
-**There is no evaluation, and that is the real gap.** I believe this prompt
-distinguishes a vague comment from a specific one, because I watched it do so
-on the cases in `tests/live/`. I cannot tell you its false-positive rate. The
-honest next step is thirty or forty real comments labelled by a human —
+**There is no real evaluation, and that is the biggest gap.** What exists is a
+handful of cases in `tests/live/` — four drafts I wrote myself, two that should
+pass and two that should not. That was enough to catch two classes of false
+positive (above) and to show the fix worked, which is more than nothing and is
+exactly why I would not ship an LLM feature without *some* harness. But four
+cases I wrote to my own taste is not an evaluation. I cannot tell you this
+prompt's false-positive rate on real feedback, and the cases I invented are
+biased towards the failures I already had in mind.
+
+The honest next step is thirty or forty real comments labelled by a human —
 actionable or not — run as a scored suite, so a prompt change can be measured
-instead of eyeballed. The `ai_check` column exists partly to make that possible:
-it records every verdict shown, so after a few cycles you could compare
-coached reviews against uncoached ones. Right now I have an opinion, not a
+instead of eyeballed. Both fixes above were found by *reading* model output and
+noticing it was wrong; that does not scale past a prototype. The `ai_check`
+column exists partly to make the real version possible: it records every
+verdict shown, so after a few cycles you could compare coached reviews against
+uncoached ones. Right now I have three green tests and an opinion, not a
 number, and I would rather say so.
 
 **Prompt injection is unhandled.** The draft comment goes into the prompt

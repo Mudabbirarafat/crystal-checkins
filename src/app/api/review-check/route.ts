@@ -78,6 +78,14 @@ export async function POST(request: Request) {
       // mode; they are not shown a stack trace from a third-party API.
       console.error("[review-check] falling back to the offline guard:", error);
     },
+    onDrop: (dropped) => {
+      // Not an error — the check ran and one claim did not survive the fact
+      // check. Logged because a rising rate here is how a prompt regression
+      // would first show up.
+      console.warn(
+        `[review-check] dropped a ${dropped.type} claim: ${dropped.reason}`,
+      );
+    },
   });
 
   return NextResponse.json({ check });

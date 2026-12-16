@@ -92,7 +92,7 @@ scores, his five previous months, and a comment that matches neither.
 | --- | --- |
 | `npm run dev` | Development server on :3000 |
 | `npm run build` | Production build |
-| `npm test` | 179 unit tests, no network and no API key needed |
+| `npm test` | 197 unit tests, no network and no API key needed |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run db:seed` | Load six months of history into Supabase |
 | `npm run ai:smoke` | One real Gemini call, to check a key works |
@@ -125,13 +125,13 @@ src/
   components/               score badge, trend chart, timeline, check panel
 supabase/                   schema.sql, seed.sql, seed.json
 scripts/                    seed generator, seeder, Gemini smoke test
-tests/                      179 unit tests
+tests/                      197 unit tests
 docs/                       the two written submission documents
 ```
 
 ## Tests
 
-179 tests, `npm test`. They run with no network and no API key: the Gemini call
+197 tests, `npm test`. They run with no network and no API key: the Gemini call
 is injected (`CheckDeps` in `src/lib/ai/check.ts`), so the orchestration — model
 succeeds, model times out, model returns nonsense, model missed a repeat the
 offline guard measured — is all exercised offline.
@@ -139,3 +139,26 @@ offline guard measured — is all exercised offline.
 The parts worth testing here are the ones where the model is *not* trusted:
 `tests/ai-parse.test.ts` covers eleven ways a response can be malformed, and
 `tests/ai-check.test.ts` covers every path through the fallback.
+
+`tests/ai-reconcile.test.ts` covers the layer that checks the model's claims
+against the scores and the history, and drops the ones they contradict — the
+failure that actually showed up in testing was not malformed JSON but
+well-formed, confident, false claims.
+
+### The live suite
+
+```powershell
+npm run ai:smoke
+```
+
+Real calls to the real API, so it needs `GOOGLE_API_KEY` and it is deliberately
+**not** part of `npm test` — that suite has to pass on a laptop with no key and
+must never fail because someone's quota ran out. Two files:
+
+- `tests/live/gemini.test.ts` asserts behaviour: a vague comment is flagged, a
+  specific one is not, a pasted previous comment is caught, and the model never
+  returns feedback for the manager to paste.
+- `tests/live/inspect.test.ts` asserts almost nothing and *prints* what the
+  model said for four drafts. It exists because a prompt change is judged on
+  its output, not on a pass/fail, and both false positives that `reconcile.ts`
+  now catches were found by reading this output and noticing it was wrong.

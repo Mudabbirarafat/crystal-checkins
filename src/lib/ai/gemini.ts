@@ -8,18 +8,30 @@ import { RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from "./prompt";
  * to read, not less, and it would hide the two settings that actually matter
  * here (responseSchema and the timeout) behind someone else's defaults.
  *
- * Model choice: Flash. This call happens while a manager sits looking at a
- * half-written review waiting for an answer, so time-to-first-token matters
- * far more than depth of reasoning. The judgement being asked for — "is this
- * sentence specific?" — is not a hard reasoning problem; it is a reading
- * comprehension problem, which is what Flash is good at and cheap at. The
- * model id is an environment variable because Google retires models for newly
- * created keys, and a 404 from a retired model should be a config change, not
- * a deploy.
+ * Model choice: Flash Lite, and that was measured rather than assumed.
+ *
+ * This call happens while a manager sits looking at a half-written review
+ * waiting for an answer, so latency matters more than depth of reasoning —
+ * the judgement being asked for ("is this sentence specific?") is reading
+ * comprehension, not hard reasoning. On the same draft and the same prompt:
+ *
+ *   gemini-3.6-flash     22.2s  (thinkingLevel: low)
+ *   gemini-3.6-flash     24.9s  (thinkingLevel: minimal)
+ *   gemini-3.6-flash     27.4s  (default thinking)
+ *   gemini-3.1-flash-lite 1.7s
+ *
+ * Same verdict, same issue count, roughly a fifteenth of the wait. The
+ * thinking models spend their time reasoning about a question that does not
+ * need it, and capping the thinking level barely moved the number. Nobody
+ * waits 22 seconds for feedback on a sentence they already wrote.
+ *
+ * The model id is an environment variable because Google retires models for
+ * newly created keys — gemini-2.5-flash already 404s for recently created
+ * ones — so a dead model should be a config change, not a deploy.
  */
 
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models";
-const DEFAULT_MODEL = "gemini-3.6-flash";
+const DEFAULT_MODEL = "gemini-3.1-flash-lite";
 
 /**
  * Hard ceiling on how long a manager waits.

@@ -85,7 +85,7 @@ room to notice. An employee reads it and learns nothing; the data the whole
 tool rests on is already worthless by the time it is stored.
 
 **What it does.** When the manager presses *Check this review*, the draft goes
-to Gemini Flash along with the three scores they just entered and that
+to Gemini Flash Lite along with the three scores they just entered and that
 person's last four reviews. It returns structured JSON — up to three typed
 issues, what the draft already does well, and up to three questions — which
 renders as an advisory panel beside the submit button.
@@ -110,16 +110,42 @@ manager who has read the issues and submits anyway was in the room and the
 model was not — and a quality gate's reliable outcome is padding written to get
 past it, which is the behaviour this is meant to reduce.
 
-**Engineering around the model.** Gemini is called with `responseMimeType:
-application/json` and a `responseSchema`, so the shape is constrained at decode
-time rather than requested politely. The response is still validated and
-normalised (`ai/parse.ts`): unknown issue types dropped, duplicates collapsed,
-the verdict re-derived from the surviving issues so the badge can never
-disagree with the list beneath it. An 8-second timeout bounds the wait. On any
-failure — no key, 429, 503, nonsense — a deterministic offline guard answers
-instead, labelled on screen as a reduced check. Its one measured finding, a
-near-verbatim repeat, is merged back into the model's answer when the model
-missed it.
+**Engineering around the model.** Four passes, each with one job.
 
-179 unit tests, no network and no API key required; the model call is injected.
-A separate live suite (`npm run ai:smoke`) makes real calls before a deploy.
+*Decode.* Gemini is called with `responseMimeType: application/json` and a
+`responseSchema`, so the shape is constrained at decode time rather than
+requested politely.
+
+*Parse* (`ai/parse.ts`). Shape is still not contents: unknown issue types
+dropped, duplicates collapsed, the verdict re-derived from the surviving issues
+so the badge can never disagree with the list beneath it.
+
+*Reconcile* (`ai/reconcile.ts`). The model's claims are checked against data
+the app already holds. In testing the real weakness was not malformed JSON but
+confident, well-formed, false claims — `missing_dimension` raised for a score
+of 4, `repeats_previous` raised against a draft that repeated nothing. The
+scores are in the draft and the previous comments are in the history, so a
+claim they contradict is dropped and the verdict recomputed. It only removes;
+it never invents an issue and never rewrites the model's wording. A reviewer
+that flags a genuinely good comment is worse than no reviewer, because the
+manager stops reading the panel.
+
+*Merge.* The offline guard's one measured finding, a near-verbatim repeat, is
+folded back in when the model missed it.
+
+**Model choice was measured, not assumed.** On the same draft and prompt:
+`gemini-3.6-flash` 22.2s (thinking low), 24.9s (minimal), 27.4s (default);
+`gemini-3.1-flash-lite` **1.7s**, same verdict and issue count. The judgement
+being asked for is reading comprehension, not reasoning, so the thinking budget
+bought nothing and cost roughly fifteen times the wait. The model id is an
+environment variable because Google retires models for newly created keys, so a
+dead model is a config change rather than a deploy.
+
+An 8-second timeout bounds the wait. On any failure — no key, 429, 503,
+nonsense — a deterministic offline guard answers instead, labelled on screen as
+a reduced check.
+
+197 unit tests, no network and no API key required; the model call is injected.
+A separate live suite (`npm run ai:smoke`) makes real calls before a deploy,
+and `tests/live/inspect.test.ts` prints what the model actually said, so a
+prompt change can be judged on its output rather than on a pass/fail.

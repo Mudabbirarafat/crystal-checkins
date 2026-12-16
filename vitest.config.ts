@@ -15,6 +15,11 @@ export default defineConfig({
   test: {
     environment: "node",
     include: ["tests/**/*.test.ts"],
+    // tests/live reaches the real Gemini API. It is deliberately not part of
+    // `npm test`: this suite must pass on a laptop with no key, on a plane,
+    // and in CI, and it must never fail because someone else's quota ran out.
+    // `npm run ai:smoke` runs those, through vitest.live.config.ts.
+    exclude: ["tests/live/**", "node_modules/**"],
     globals: false,
   },
 });

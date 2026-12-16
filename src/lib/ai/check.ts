@@ -1,12 +1,20 @@
 import { COMMENT_MIN } from "../validation";
 import { buildCheckPrompt } from "./prompt";
-import { callGemini, geminiConfigured, GeminiUnavailable } from "./gemini";
+import { callGemini, geminiConfigured } from "./gemini";
 import { offlineCheck } from "./offline";
-import { parseCheck, UnusableModelOutput } from "./parse";
+import { parseCheck } from "./parse";
+import { reconcile, type Dropped } from "./reconcile";
 import type { Review, ReviewCheck, ReviewDraft } from "../types";
 
 /**
- * Orchestration: deterministic guard, then the model, then a merge.
+ * Orchestration.
+ *
+ * Four passes, each with one job:
+ *
+ *   offlineCheck  what can be decided without a model at all
+ *   parseCheck    is the model's answer the right shape?
+ *   reconcile     are its claims true, given the scores and the history?
+ *   mergeChecks   did it miss something the offline guard measured?
  *
  * The order matters and each branch is deliberate.
  */
@@ -18,7 +26,14 @@ export interface CheckDeps {
   /** Injected so tests can run the whole path without a network. */
   callModel?: (prompt: string) => Promise<string>;
   modelAvailable?: () => boolean;
+  /** The check could not run; the offline guard answered instead. */
   onError?: (error: unknown) => void;
+  /**
+   * The check ran, but one of its claims contradicted the data and was
+   * dropped. Not an error — worth logging separately, because a rising rate
+   * here is how you would notice a prompt regression.
+   */
+  onDrop?: (dropped: Dropped) => void;
 }
 
 export async function checkReview(
@@ -47,18 +62,17 @@ export async function checkReview(
       history.slice(0, HISTORY_WINDOW),
     );
     const parsed = parseCheck(await callModel(prompt));
-    return mergeChecks(parsed, local);
+
+    const checked = reconcile(parsed, draft, history, deps.onDrop);
+
+    return mergeChecks(checked, local);
   } catch (error) {
     // Degrade, never block. A manager cannot be stopped from writing a review
-    // because a third-party API is having an afternoon.
-    if (
-      deps.onError &&
-      (error instanceof GeminiUnavailable || error instanceof UnusableModelOutput)
-    ) {
-      deps.onError(error);
-    } else if (deps.onError) {
-      deps.onError(error);
-    }
+    // because a third-party API is having an afternoon. GeminiUnavailable and
+    // UnusableModelOutput are the expected failures; anything else is a bug
+    // here rather than out there, but it reaches the same fallback because the
+    // manager's needs are identical either way.
+    deps.onError?.(error);
     return local;
   }
 }

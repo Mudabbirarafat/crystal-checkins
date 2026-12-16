@@ -8,7 +8,7 @@ import type { Review, ReviewDraft, Score } from "../types";
  * Kept in its own file, as pure functions over plain data, for one reason: a
  * prompt is the part of an LLM feature most likely to be wrong, and the only
  * way to iterate on it honestly is to be able to snapshot it in a test and
- * diff it when it changes. tests/unit/prompt.test.ts does exactly that.
+ * diff it when it changes. tests/ai-prompt.test.ts does exactly that.
  *
  * Three decisions worth defending:
  *
@@ -37,13 +37,19 @@ Judge only the draft comment. Decide whether an employee reading it would know (
 
 Flag an issue only when it is clearly present. A short comment that names a specific thing is better than a long one that does not; do not flag length on its own.
 
+Two rules that govern every issue type below:
+
+1. A comment does not have to discuss all three dimensions. Only a score of 1, 2 or 5 needs explaining - those are the ones an employee will ask about. Scores of 3 and 4 are unremarkable, and a comment that says nothing at all about them is complete, not deficient. Never raise an issue of ANY type because a dimension scored 3 or 4 went undiscussed, and never ask the manager to add something about one.
+
+2. A dimension is covered when the comment describes the work or the behaviour, even if it never uses the dimension's name. "The scheduler fix was subtle and he found it in a day" covers Output Quality. "He has missed four team sessions" covers Teamwork and Attendance. Do not require the manager to name a dimension, or to restate a score in words.
+
 The issue types, and what each means:
 - vague: praise or criticism with no observable behaviour behind it ("great attitude", "needs to improve", "keep it up").
 - no_example: a claim about the month with nothing from the month in it - no project, incident, date or piece of work.
 - contradicts_score: the written comment does not fit the scores. A score of 2 next to a comment that is entirely positive, a 5 next to a comment that only lists problems, or a dimension scored sharply up or down with no sign of it in the text.
-- repeats_previous: the draft says substantially what a previous month already said. Judge meaning, not wording.
-- missing_dimension: a dimension scored 2 or lower, or 5, goes unmentioned in the comment. Those are the scores an employee will ask about.
-- no_next_step: nothing the employee could actually do differently next month.
+- repeats_previous: the draft says substantially what a previous month already said. Judge meaning, not wording. This is ONLY about the draft saying the same thing again. A draft that covers different ground from last month is not repetition - that is the normal case, and not an issue of any kind.
+- missing_dimension: a dimension scored 1, 2 or 5 goes unmentioned in the comment. Those are the scores an employee will ask about. Scores of 3 and 4 are unremarkable and need no explanation: NEVER raise this issue for a 3 or a 4. If no dimension is scored 1, 2 or 5, this issue cannot apply at all.
+- no_next_step: the comment leaves the employee nothing they could actually do differently next month. ONE clear expectation anywhere in the comment is enough to satisfy this - it does not need one per dimension. Do not raise this because a next step covers some dimensions and not others.
 
 Rules you must not break:
 - Never write replacement feedback, suggested sentences, or any wording for the manager to paste. The feedback must stay the manager's own words.
