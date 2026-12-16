@@ -1,0 +1,1142 @@
+[
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Steady on the day-to-day queue. I would like to see them volunteer for one piece of work outside the queue next month — the stocktake automation would suit them.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Volunteered to own the on-call rota after months of it drifting, and has run it fairly since — including taking the Diwali week themselves.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Consistent output and no missed deadlines. Where I would push is scope: they take the ticket as written rather than asking whether it is the right ticket.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Another good month. Thanks for all the hard work.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Performance is where I would expect it to be. Keep doing what you are doing.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Turned the quarterly audit prep from a two-week scramble into a half-day checklist. Finance asked who did it, which does not happen often.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Mentored Ibrahim through his first production incident rather than taking the keyboard off him. Slower that night, much faster the next time it happens.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Solid contributor. No concerns from my side this month.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Caught the duplicate-charge bug in the settlement job before it reached customers — that was a quiet, careful read of a log nobody asked them to read. Also covered two days of Hana's on-call without being asked.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Led the move to the new carrier API without a single missed shipment, including the weekend cutover. Wrote the rollback plan first, which is why the one failure on Sunday night cost us ten minutes instead of a day.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Doing well. Continues to be a strong member of the team.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Strong delivery on the ingestion rewrite — it went in clean and the tests caught two regressions before release. Paired with Ibrahim on the tricky part, which Ibrahim said was the most useful day of his month.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "The migration work landed on time and well tested. Noticed he skipped both design reviews this month; I would rather he pushed back on the meeting than stopped turning up to it.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Output is as good as ever — the caching change took a second off the median page load. Two colleagues have mentioned that pull request reviews from him have become short and sharp. Worth a conversation.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Shipped everything he committed to. Did not attend the team retro again and left the on-call handover to Deepa without agreeing it first. The work is not the issue here.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 2,
+    "comment": "Technically this was his best month of the half: the scheduler fix was subtle and he found it quickly. But he has now missed four consecutive team sessions and Jasleen has stopped routing work through him because she cannot get a response. I have asked for a one-to-one.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 2,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 3,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Great attitude and always willing to help out. Pleasure to work with.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 3,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Nothing to flag this month. Steady as always.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 3,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Solid contributor. No concerns from my side this month.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Another good month. Thanks for all the hard work.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Took the September invoicing backlog from 340 open items to under 20 in three weeks, and wrote up the matching rules so the next person does not start from scratch. Kept the daily standups short and useful throughout.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Doing well. Continues to be a strong member of the team.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "The dashboard rebuild looks good and the stakeholders are happy. It ran two weeks over because the data model was settled late; starting with the schema next time would avoid most of that.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Took on the supplier audit and got through it. The findings were right but the write-up assumed a lot of context the reader did not have; worth a second pass for the audience before sending.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Nothing to flag this month. Steady as always.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Handled a difficult week with the vendor escalation calmly. Documentation is still thin: the runbook for the nightly job has not been touched since July and someone else will need it eventually.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Great attitude and always willing to help out. Pleasure to work with.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Covered the queue well while Mariam was away. Three of the handovers back to her were verbal only, which meant repeating work on the Monday.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Performance is where I would expect it to be. Keep doing what you are doing.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Reliable throughout a messy month. They raise blockers clearly but tend to wait for the standup to do it, which can cost half a day — a message at the time is fine.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Great attitude and always willing to help out. Pleasure to work with.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Nothing to flag this month. Steady as always.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Doing well. Continues to be a strong member of the team.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Solid month. The reconciliation work landed on time, though the first version missed the partial-refund case and needed a second pass. Next month I would like to see the edge cases listed before the work starts, not after review.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Good delivery on the carrier integration. Two of the four tickets came back from QA for the same missing validation — worth a self-check against the acceptance criteria before moving a ticket to review.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Solid contributor. No concerns from my side this month.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Picked up the reporting work at short notice and got it out. The numbers were right but the format changed without telling the finance team, which cost them an afternoon. Worth a heads-up next time.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Covered the queue well while Mariam was away. Three of the handovers back to her were verbal only, which meant repeating work on the Monday.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Reliable throughout a messy month. They raise blockers clearly but tend to wait for the standup to do it, which can cost half a day — a message at the time is fine.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 5,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Spotted that the weekly exception report had been silently empty since the schema change in July, and fixed it the same afternoon. Nobody else had noticed in two months.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 5,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Rewrote the onboarding checklist after watching two new starters get stuck on the same step. Three people have used it since and none of them needed help.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 5,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Shipped the supplier portal rewrite a week early with no rollback. The handover document was good enough that support stopped escalating portal questions to engineering entirely.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 5,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Ran the warehouse stocktake single-handed when two people were out sick, and still filed the variance report on the Monday. Flagged the mislabelled pallets rather than quietly fixing them, which was the right call.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 5,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Took the September invoicing backlog from 340 open items to under 20 in three weeks, and wrote up the matching rules so the next person does not start from scratch. Kept the daily standups short and useful throughout.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 5,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 2,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Attendance has been irregular — six late starts and one no-show in four weeks. We have agreed a check-in at 9:15 each morning for the next month.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 2,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Quality slipped this month: four of nine reports needed rework for the same transposition error. Suggested they re-run the totals against the source before sending, and we will look at it again next month.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "The dashboard rebuild looks good and the stakeholders are happy. It ran two weeks over because the data model was settled late; starting with the schema next time would avoid most of that.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Steady on the day-to-day queue. I would like to see them volunteer for one piece of work outside the queue next month — the stocktake automation would suit them.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Took on the supplier audit and got through it. The findings were right but the write-up assumed a lot of context the reader did not have; worth a second pass for the audience before sending.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Good delivery on the carrier integration. Two of the four tickets came back from QA for the same missing validation — worth a self-check against the acceptance criteria before moving a ticket to review.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000010",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Caught the duplicate-charge bug in the settlement job before it reached customers — that was a quiet, careful read of a log nobody asked them to read. Also covered two days of Hana's on-call without being asked.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000010",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Ran the warehouse stocktake single-handed when two people were out sick, and still filed the variance report on the Monday. Flagged the mislabelled pallets rather than quietly fixing them, which was the right call.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000010",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Spotted that the weekly exception report had been silently empty since the schema change in July, and fixed it the same afternoon. Nobody else had noticed in two months.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000010",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Performance is where I would expect it to be. Keep doing what you are doing.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000010",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Another good month. Thanks for all the hard work.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "22222222-2222-4222-8222-000000000010",
+    "reviewer_id": "11111111-1111-4111-8111-000000000001",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Doing well. Continues to be a strong member of the team.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Solid contributor. No concerns from my side this month.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Great attitude and always willing to help out. Pleasure to work with.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Another good month. Thanks for all the hard work.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Mentored Ibrahim through his first production incident rather than taking the keyboard off him. Slower that night, much faster the next time it happens.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Rewrote the onboarding checklist after watching two new starters get stuck on the same step. Three people have used it since and none of them needed help.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000001",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 5,
+    "teamwork": 4,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 3,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Handled a difficult week with the vendor escalation calmly. Documentation is still thin: the runbook for the nightly job has not been touched since July and someone else will need it eventually.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 3,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Solid month. The reconciliation work landed on time, though the first version missed the partial-refund case and needed a second pass. Next month I would like to see the edge cases listed before the work starts, not after review.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 3,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Consistent output and no missed deadlines. Where I would push is scope: they take the ticket as written rather than asking whether it is the right ticket.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 3,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Picked up the reporting work at short notice and got it out. The numbers were right but the format changed without telling the finance team, which cost them an afternoon. Worth a heads-up next time.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 3,
+    "attendance": 2,
+    "teamwork": 4,
+    "comment": "Nothing to flag this month. Steady as always.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000002",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 2,
+    "teamwork": 4,
+    "comment": "The dashboard rebuild looks good and the stakeholders are happy. It ran two weeks over because the data model was settled late; starting with the schema next time would avoid most of that.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Performance is where I would expect it to be. Keep doing what you are doing.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Took on the supplier audit and got through it. The findings were right but the write-up assumed a lot of context the reader did not have; worth a second pass for the audience before sending.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Consistent output and no missed deadlines. Where I would push is scope: they take the ticket as written rather than asking whether it is the right ticket.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Doing well. Continues to be a strong member of the team.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Picked up the reporting work at short notice and got it out. The numbers were right but the format changed without telling the finance team, which cost them an afternoon. Worth a heads-up next time.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000003",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Another good month. Thanks for all the hard work.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Good delivery on the carrier integration. Two of the four tickets came back from QA for the same missing validation — worth a self-check against the acceptance criteria before moving a ticket to review.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Handled a difficult week with the vendor escalation calmly. Documentation is still thin: the runbook for the nightly job has not been touched since July and someone else will need it eventually.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Solid contributor. No concerns from my side this month.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Steady on the day-to-day queue. I would like to see them volunteer for one piece of work outside the queue next month — the stocktake automation would suit them.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 3,
+    "comment": "Solid month. The reconciliation work landed on time, though the first version missed the partial-refund case and needed a second pass. Next month I would like to see the edge cases listed before the work starts, not after review.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000004",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Reliable throughout a messy month. They raise blockers clearly but tend to wait for the standup to do it, which can cost half a day — a message at the time is fine.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Shipped the supplier portal rewrite a week early with no rollback. The handover document was good enough that support stopped escalating portal questions to engineering entirely.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Great attitude and always willing to help out. Pleasure to work with.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Nothing to flag this month. Steady as always.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Led the move to the new carrier API without a single missed shipment, including the weekend cutover. Wrote the rollback plan first, which is why the one failure on Sunday night cost us ten minutes instead of a day.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Turned the quarterly audit prep from a two-week scramble into a half-day checklist. Finance asked who did it, which does not happen often.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000005",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 5,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Performance is where I would expect it to be. Keep doing what you are doing.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Volunteered to own the on-call rota after months of it drifting, and has run it fairly since — including taking the Diwali week themselves.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Another good month. Thanks for all the hard work.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Shipped the supplier portal rewrite a week early with no rollback. The handover document was good enough that support stopped escalating portal questions to engineering entirely.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Spotted that the weekly exception report had been silently empty since the schema change in July, and fixed it the same afternoon. Nobody else had noticed in two months.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000006",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 5,
+    "comment": "Caught the duplicate-charge bug in the settlement job before it reached customers — that was a quiet, careful read of a log nobody asked them to read. Also covered two days of Hana's on-call without being asked.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Qiang had another reliable month. The analysis work was accurate and delivered on time, and he is always willing to pick up extra when the team is stretched. No concerns.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Qiang had another reliable month. The analysis work was accurate and delivered on time, and he is always willing to pick up extra when the team is stretched. No concerns.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Qiang had another reliable month. The analysis work was accurate and delivered on time, and he is always willing to pick up extra when the team is stretched. No concerns.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Qiang had another dependable month. The analysis work was accurate and delivered on time, and he is always willing to pick up extra when the team is stretched. No concerns.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Qiang had another reliable month. The analysis work was accurate and delivered on time, and he is always willing to pick up extra when the team is stretched. Nothing to raise.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000007",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Qiang took over the carrier reconciliation when Lucas was out and found the duplicate-manifest problem that had been costing us about four hours a week. First time I have seen him push back on a process, and he was right to.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Covered the queue well while Mariam was away. Three of the handovers back to her were verbal only, which meant repeating work on the Monday.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Solid month. The reconciliation work landed on time, though the first version missed the partial-refund case and needed a second pass. Next month I would like to see the edge cases listed before the work starts, not after review.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Good delivery on the carrier integration. Two of the four tickets came back from QA for the same missing validation — worth a self-check against the acceptance criteria before moving a ticket to review.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 4,
+    "attendance": 3,
+    "teamwork": 4,
+    "comment": "Performance is where I would expect it to be. Keep doing what you are doing.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Good month overall. Keep it up.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000008",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Solid contributor. No concerns from my side this month.",
+    "created_at": "2026-12-03T09:55:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-06-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Covered the queue well while Mariam was away. Three of the handovers back to her were verbal only, which meant repeating work on the Monday.",
+    "created_at": "2026-07-03T09:20:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-07-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Reliable throughout a messy month. They raise blockers clearly but tend to wait for the standup to do it, which can cost half a day — a message at the time is fine.",
+    "created_at": "2026-08-04T09:27:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-08-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Handled a difficult week with the vendor escalation calmly. Documentation is still thin: the runbook for the nightly job has not been touched since July and someone else will need it eventually.",
+    "created_at": "2026-09-05T09:34:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-09-01",
+    "output_quality": 3,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "The dashboard rebuild looks good and the stakeholders are happy. It ran two weeks over because the data model was settled late; starting with the schema next time would avoid most of that.",
+    "created_at": "2026-10-06T09:41:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-10-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Steady on the day-to-day queue. I would like to see them volunteer for one piece of work outside the queue next month — the stocktake automation would suit them.",
+    "created_at": "2026-11-07T09:48:00Z"
+  },
+  {
+    "employee_id": "33333333-3333-4333-8333-000000000009",
+    "reviewer_id": "11111111-1111-4111-8111-000000000002",
+    "period_month": "2026-11-01",
+    "output_quality": 4,
+    "attendance": 4,
+    "teamwork": 4,
+    "comment": "Great attitude and always willing to help out. Pleasure to work with.",
+    "created_at": "2026-12-03T09:55:00Z"
+  }
+]

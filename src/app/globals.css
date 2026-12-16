@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/*
+  One restrained palette, defined once.
+
+  This is an internal HR tool that managers open twelve times a year and
+  employees open when they are anxious about a score. It is not a place for
+  decoration. The design does two things: make a 1-5 score legible at a
+  glance, and make written feedback comfortable to read at length.
+
+  Scores get a diverging scale (red through amber to green) because that is
+  the one place colour carries meaning rather than mood. Everything else is
+  ink on paper with a single slate accent.
+*/
+@theme {
+  --color-ink-50: #f6f7f9;
+  --color-ink-100: #eceef2;
+  --color-ink-200: #d8dce4;
+  --color-ink-300: #b4bbc9;
+  --color-ink-400: #8a93a6;
+  --color-ink-500: #67718a;
+  --color-ink-600: #4d566d;
+  --color-ink-700: #3b4257;
+  --color-ink-800: #272c3c;
+  --color-ink-900: #171b27;
+
+  --color-accent-400: #5b8def;
+  --color-accent-500: #3a6fd8;
+  --color-accent-600: #2b55ae;
+
+  /* Score scale, 1 to 5. */
+  --color-score-1: #c0392b;
+  --color-score-2: #d98324;
+  --color-score-3: #b4951f;
+  --color-score-4: #4e8a4a;
+  --color-score-5: #2f6f52;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-ink-50);
+  color: var(--color-ink-800);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Feedback is prose and deserves prose measure. */
+.prose-feedback {
+  max-width: 68ch;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.thinking {
+  animation: pulse-soft 1.4s ease-in-out infinite;
+}
